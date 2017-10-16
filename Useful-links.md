@@ -10,4 +10,6 @@
 4. HowTo Linux, leJOs:
 [link](http://www.bartneck.de/2017/06/04/tutorial-on-how-to-install-and-run-java-on-lego-mindstorms-ev3-using-eclipse-on-mac-os-x/)
 
+5. leJOS Run Java on the Lego EV3, NXT or RCX [leJOS](https://sourceforge.net/projects/lejos/files/lejos-EV3/)
+
 
