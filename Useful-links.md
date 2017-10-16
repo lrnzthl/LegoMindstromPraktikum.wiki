@@ -1,8 +1,9 @@
 Photos of the track:
-https://imgur.com/a/3cXE4
+[imgur](https://imgur.com/a/3cXE4)
 
 Lego wiki with docu from last year:
-legowiki.humanoids.kit.edu
+[link](https://legowiki.humanoids.kit.edu/?)
 
 leJOS Getting started page:
-https://sourceforge.net/p/lejos/wiki/Getting%20started%20with%20leJOS%20EV3/
+[source forge](https://sourceforge.net/p/lejos/wiki/Getting%20started%20with%20leJOS%20EV3/)
+
