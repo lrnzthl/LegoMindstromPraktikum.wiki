@@ -7,7 +7,7 @@
 3. leJOS Getting started page:
 [source forge](https://sourceforge.net/p/lejos/wiki/Getting%20started%20with%20leJOS%20EV3/)
 
-4. HowTo Linux, leJOs:
+4. HowTo Mac, leJOs:
 [link](http://www.bartneck.de/2017/06/04/tutorial-on-how-to-install-and-run-java-on-lego-mindstorms-ev3-using-eclipse-on-mac-os-x/)
 
 5. leJOS Run Java on the Lego EV3, NXT or RCX [leJOS](https://sourceforge.net/projects/lejos/files/lejos-EV3/)
