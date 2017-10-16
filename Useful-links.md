@@ -1,9 +1,13 @@
-Photos of the track:
+1. Photos of the track:
 [imgur](https://imgur.com/a/3cXE4)
 
-Lego wiki with docu from last year:
+2. Lego wiki with docu from last year:
 [link](https://legowiki.humanoids.kit.edu/?)
 
-leJOS Getting started page:
+3. leJOS Getting started page:
 [source forge](https://sourceforge.net/p/lejos/wiki/Getting%20started%20with%20leJOS%20EV3/)
+
+4. HowTo Linux, leJOs:
+[link](http://www.bartneck.de/2017/06/04/tutorial-on-how-to-install-and-run-java-on-lego-mindstorms-ev3-using-eclipse-on-mac-os-x/)
+
 
