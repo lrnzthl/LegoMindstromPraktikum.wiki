@@ -2,7 +2,8 @@ The track consists of different obstacles.
 
 
 
-![asdas](https://github.com/lrnzthl/LegoMindstromPraktikum/blob/master/1dMpl06.jpg)
+![Track, side1](https://github.com/lrnzthl/LegoMindstromPraktikum/blob/master/Track_images/track_side1.jpg)
+![Track, side2](https://github.com/lrnzthl/LegoMindstromPraktikum/blob/master/Track_images/track_side2.jpg)
 
 Photos:
 https://imgur.com/a/3cXE4
