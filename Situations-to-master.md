@@ -22,7 +22,7 @@ Die Situationen mit denen der Roboter umgehen können soll lassen sich wie folgt
     3. fahre Rampe runter
 5. finde farbige Fläche auf dem Boden. Nehme an, dass diese Anfang von dem Labyrinth ist. Nehme an, dass Labyrinth ohne Schleifen ist. Benutze  [let hand on wall](https://en.wikipedia.org/wiki/Maze_solving_algorithm#Wall_follower).
     1. bei jeder Kreuzeung fahre links
-    2. bei einer Dead-end, geh zurück
+    2. bei einer Dead-end, geh zurück und bei der Kreuzung 
     3. merke die Abbiegungen
     
 
