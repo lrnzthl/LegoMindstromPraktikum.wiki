@@ -9,6 +9,8 @@ Die Situationen mit denen der Roboter umgehen können soll lassen sich wie folgt
         2. abgeknickte Kurve Beispiel => |_
     5. behandle Sackgassensituation
 2. ungleichmäßiger und beweglicher Untergrund
+    (Annahme: wir benutzen den Gyroscope )
+      1. Fallst wir uns auf einer Platform, mit Steigung != 0 uns befinden, dann langsamer fahren.
 3. Hindernis auf der Strecke
     1. versuche Hindernis zu überfrahren (bzw. nach Seite zu schieben)
     2. ist einer von den Motoren abgewürgt (istStalled) 
