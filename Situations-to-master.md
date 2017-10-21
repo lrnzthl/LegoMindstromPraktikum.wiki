@@ -9,6 +9,10 @@ Die Situationen mit denen der Roboter umgehen können soll lassen sich wie folgt
     5. behandle Sackgassensituation
 2. ungleichmäßiger und beweglicher Untergrund
 3. Hindernis auf der Strecke
+    1. versuche Hindernis zu überfrahren (bzw. nach Seite zu schieben)
+    2. ist einer von den Motoren abgewürgt (istStalled) 
+          1. ja => versuche um es herumzufahren; Objekt ist eine Wand (kann nicht verschoben sein)
+          2. nein => fortfahren
 4. Brücke
     1. fahre Rampe hoch
     2. vermeide das herrunterfallen
