@@ -13,3 +13,4 @@
 5. leJOS Run Java on the Lego EV3, NXT or RCX [leJOS](https://sourceforge.net/projects/lejos/files/lejos-EV3/)
 
 
+6. Sensors and Motors EV3 explained http://gillespie.agrilife.org/files/2015/04/EV3-Motors-Sensors-Explained.pdf
