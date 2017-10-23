@@ -12,7 +12,7 @@ Contact: nidenov@gmail.com
 Skype: 
 
 
-Santiago Tafur - orga
-%TODO: Photo
-Contact: santiag95@hotmail.com
+Santiago Tafur - orga   
+%TODO: Photo   
+Contact: santiag95@hotmail.com   
 Skype: santiago.tafur
