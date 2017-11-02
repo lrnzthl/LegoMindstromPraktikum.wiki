@@ -16,3 +16,5 @@
 6. Sensors and Motors EV3 explained [PDF](http://gillespie.agrilife.org/files/2015/04/EV3-Motors-Sensors-Explained.pdf)
 
 7. leJOS API Documentation [Docs](http://www.lejos.org/ev3/docs/)
+
+8. [lucidchard](https://www.lucidchart.com)
