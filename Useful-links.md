@@ -17,4 +17,4 @@
 
 7. leJOS API Documentation [Docs](http://www.lejos.org/ev3/docs/)
 
-8. [lucidchard](https://www.lucidchart.com)
+8. [lucidchart](https://www.lucidchart.com)
