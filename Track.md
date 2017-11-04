@@ -5,7 +5,7 @@ https://imgur.com/a/3cXE4
 Überblick von der Strecke: 
 
 ![Track, side1](https://i.imgur.com/1dMpl06.jpg)
-![Track, side2](https://imgur.com/Byz654h)
+![Track, side2](https://i.imgur.com/Byz654h.jpg)
 
 
 ### Linie folgen ###
@@ -17,12 +17,12 @@ Der Robot soll fähig sein, eine weiße Linie zu folgen.
 
 Ein Labyrinth zu überwinden, ist auch ein Teil der Strecke. Dieses beinhaltet keine Schleifen und ist wieder eine weiße Linie. 
 
-![Labyrinth](https://imgur.com/qRmMLOE)
+![Labyrinth](https://i.imgur.com/qRmMLOE.jpg)
 
 ### Verschiebung von Hindernisse ###
 
-![Hindernisse](https://imgur.com/Gp1snyN)
+![Hindernisse](https://i.imgur.com/Gp1snyN.jpg)
 
 ### Brücke ###
 
-![Brücke](ürttps://imgur.com/Gp1snyN)
+![Brücke](https://i.imgur.com/s1Zx6pQ.jpg)
