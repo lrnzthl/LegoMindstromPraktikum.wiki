@@ -4,8 +4,8 @@ https://imgur.com/a/3cXE4
 
 Überblick von der Strecke: 
 
-![Track, side1](https://github.com/lrnzthl/LegoMindstromPraktikum/blob/master/Track_images/track_side1.jpg)
-![Track, side2](https://github.com/lrnzthl/LegoMindstromPraktikum/blob/master/Track_images/track_side2.jpg)
+![Track, side1](https://i.imgur.com/1dMpl06.jpg)
+![Track, side2](https://imgur.com/Byz654h)
 
 
 ### Linie folgen ###
