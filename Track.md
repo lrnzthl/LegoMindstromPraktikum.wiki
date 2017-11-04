@@ -11,7 +11,7 @@ https://imgur.com/a/3cXE4
 ### Linie folgen ###
 
 Der Robot soll fähig sein, eine weiße Linie zu folgen.
-![Linie](https://imgur.com/OaEsafp)
+![Linie](https://i.imgur.com/OaEsafp.jpg)
 
 ### Labyrinth ###
 
