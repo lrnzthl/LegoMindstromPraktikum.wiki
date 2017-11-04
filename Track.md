@@ -11,7 +11,7 @@ https://imgur.com/a/3cXE4
 ### Linie folgen ###
 
 Der Robot soll fähig sein, eine weiße Linie zu folgen.
-![Linie](https://raw.githubusercontent.com/lrnzthl/LegoMindstromPraktikum/master/Track_images/linie.jpg)
+![Linie](https://i.imgur.com/1dMpl06.jpg)
 
 ### Labyrinth ###
 
