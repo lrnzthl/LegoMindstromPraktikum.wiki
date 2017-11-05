@@ -1,5 +1,11 @@
 TODOs:
 
-1. Brick nach hinten umbauen.
+##für 06.11:##
+- Menu testen
+- Gyroscope einbauen und initialisieren
+- Line-Klasse testen und debuggen
+- Alle Sensoren initialisieren und kalibrieren
 
-2. 
+Problem:
+
+##vor 13.11:##
