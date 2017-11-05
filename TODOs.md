@@ -1,6 +1,6 @@
 TODOs:
 
-## für 06.11: ##
+# TODOs für 06.11: #
 - Menu testen
 - Gyroscope einbauen und initialisieren
 - Line-Klasse testen und debuggen
@@ -10,4 +10,11 @@ Probleme:
 -
 -
 
-# vor 13.11: #
+## TODOs vor 13.11: ##
+-
+-
+-
+
+# TODOs für 20.11 #
+-
+-
