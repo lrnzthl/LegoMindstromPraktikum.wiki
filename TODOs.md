@@ -7,9 +7,14 @@ TODOs:
 - Alle Sensoren initialisieren und kalibrieren ✓
 - Lücke in der Linie? ✓
 
+Geloest:
+- Menu funktioniert
+
+
 Probleme:
 - wie kommen wir auf 90 grad
 - Gyroscope noch nicht getestet bzw. in Programm benutzt
+- mit Enter/Escape das Programm abbrechen!
 
 ### TODOs vor 13.11: ###
 - Geodreieck
