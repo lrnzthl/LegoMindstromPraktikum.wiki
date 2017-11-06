@@ -1,4 +1,4 @@
-1. Photos of the track:
+1. Photos:
 [imgur](https://imgur.com/a/3cXE4)
 
 2. Lego wiki with docu from last year:
