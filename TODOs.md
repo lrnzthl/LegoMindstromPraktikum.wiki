@@ -1,21 +1,21 @@
 TODOs:
 
 # TODOs für 06.11: #
-- Menu testen
-- Gyroscope einbauen und initialisieren
-- Line-Klasse testen und debuggen
-- Alle Sensoren initialisieren und kalibrieren
-- Lücke in der Linie?
+- Menu testen ✓
+- Gyroscope einbauen ✓ und initialisieren *
+- Line-Klasse testen und debuggen - *
+- Alle Sensoren initialisieren und kalibrieren ✓
+- Lücke in der Linie? ✓
 
 Probleme:
--
--
+- wie kommen wir auf 90 grad
+- Gyroscope noch nicht getestet bzw. in Programm benutzt
 
 ### TODOs vor 13.11: ###
--
--
+- Geodreieck
+- neues Uebungsblatt
 -
 
 # TODOs für 13.11 #
--
--
+- Geodreieck
+- Line-Klasse bis zum Ende, funktionierend haben
