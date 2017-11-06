@@ -5,6 +5,7 @@ TODOs:
 - Gyroscope einbauen und initialisieren
 - Line-Klasse testen und debuggen
 - Alle Sensoren initialisieren und kalibrieren
+- Lücke in der Linie?
 
 Probleme:
 -
