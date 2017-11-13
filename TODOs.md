@@ -25,7 +25,7 @@ Probleme:
 - Geodreieck
 - Line-Klasse bis zum Ende, funktionierend haben
 
-### TODOs vor 20 #
+### TODOs vor 20.11 ###
 - Lücke in der Linie implementieren
 - Anpassung der Geschwindigkeit bei Kurven
 - Basis code für Labyrinth
