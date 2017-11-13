@@ -24,3 +24,10 @@ Probleme:
 # TODOs für 13.11 #
 - Geodreieck
 - Line-Klasse bis zum Ende, funktionierend haben
+
+### TODOs vor 20 #
+- Lücke in der Linie implementieren
+- Anpassung der Geschwindigkeit bei Kurven
+- Basis code für Labyrinth
+- Wie erkennen den Farbcode zwischen Streckenteilen. 
+- Hindernisse?
