@@ -34,11 +34,12 @@ Probleme:
 - Hindernisse?
 
 # TODOs für 20.11 #
-- Geodreieck 
+- Geodreieck und komische Rotation kalibrieren 
 - Linie mastern
   - Hindernisse mastern
-- Servo
-- Ultraschall
-- RGB Sensor 
-- 
+- Servo initialisieren und kalibrieren - Methoden in Hardware schreiben
+- Ultraschall initialisieren und kalibrieren - Methoden in Hardware schreiben
+- RGB Sensor initialisieren und kalibrieren - Methoden in Hardware schreiben
+- foundBeacon
+- kleinere Kabeln anstatt lägnere Kabeln bei den Motoren
 
