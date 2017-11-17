@@ -28,6 +28,7 @@ Probleme:
 ### TODOs vor 20.11 ###
 - Lücke in der Linie implementieren
 - Anpassung der Geschwindigkeit bei Kurven
+- Flow chart labyrinth
 - Basis code für Labyrinth
 - Wie erkennen den Farbcode zwischen Streckenteilen. 
 - Hindernisse?
