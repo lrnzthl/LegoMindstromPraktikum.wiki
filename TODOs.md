@@ -36,7 +36,7 @@ Probleme:
 # TODOs für 20.11 #
 - Geodreieck 
 - Linie mastern
- - - Hindernisse mastern
+  - Hindernisse mastern
 - Servo
 - Ultraschall
 - RGB Sensor 
