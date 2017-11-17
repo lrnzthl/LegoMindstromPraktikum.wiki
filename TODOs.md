@@ -33,7 +33,7 @@ Probleme:
 - Wie erkennen den Farbcode zwischen Streckenteilen. 
 - Hindernisse?
 
-# TODOs für 13.11 #
+# TODOs für 20.11 #
 - Geodreieck 
 - Linie mastern
 - Hindernisse mastern
