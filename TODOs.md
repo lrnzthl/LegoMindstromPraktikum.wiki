@@ -32,3 +32,9 @@ Probleme:
 - Basis code für Labyrinth
 - Wie erkennen den Farbcode zwischen Streckenteilen. 
 - Hindernisse?
+
+# TODOs für 13.11 #
+- Geodreieck 
+- Linie mastern
+- Hindernisse mastern
+
