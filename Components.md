@@ -1,4 +1,5 @@
 Aktueller Zustand des Roboters 21.11
+Alles geplannt, ist schon am Robot.
 ![Robot 21.11](https://i.imgur.com/yJB0t9t.jpg)
 
 
@@ -18,3 +19,8 @@ benutzt sind:
 * Servo: EV3-Medium-Servo-Motor-45503
 * Color sensor: 1* EV3-Color-Sensor
 * Touch sensor: 2* EV3-Touch-Sensor
+
+
+Robot 21.10
+Grundfunktionalität ist da.
+![Robot 21.10](https://i.imgur.com/pRvQBSH.jpg)
