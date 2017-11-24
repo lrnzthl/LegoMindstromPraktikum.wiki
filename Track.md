@@ -19,7 +19,7 @@ Das Hindernis befindet sich auf der geraden Linie. Man darf (kann auch nicht) da
 
 ### Labyrinth ###
 
-Ein Labyrinth zu überwinden, ist auch ein Teil der Strecke. Dieses beinhaltet keine Schleifen und ist wieder eine weiße Linie. 
+Ein Labyrinth zu überwinden, ist auch ein Teil der Strecke. Dieses beinhaltet keine Schleifen und ist wieder eine weiße Linie. Bei jeder Kurve gibt es rotes Klebeband. 
 
 ![Labyrinth](https://i.imgur.com/YiNHPMP.jpg)
 
