@@ -1,4 +1,4 @@
-Aktueller Zustand des Roboters 21.11
+Aktueller Zustand des Roboters 20.11
 Alles geplannt, ist schon am Robot.
 ![Robot 21.11](https://i.imgur.com/yJB0t9t.jpg)
 
