@@ -46,5 +46,6 @@ Probleme:
 # TODOs für 27.11 #
 - komische Rotation noch vorhanden?
 - foundBeacon funktioniert?
+- Rotation nur mit rechten(linken) Rad messen
 - Hindernisse
 - Labyrinth!
