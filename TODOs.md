@@ -37,9 +37,14 @@ Probleme:
 - Geodreieck und komische Rotation kalibrieren 
 - Linie mastern
   - Hindernisse mastern
-- Servo initialisieren und kalibrieren - Methoden in Hardware schreiben
-- Ultraschall initialisieren und kalibrieren - Methoden in Hardware schreiben
-- RGB Sensor initialisieren und kalibrieren - Methoden in Hardware schreiben
-- foundBeacon
-- kleinere Kabeln anstatt lägnere Kabeln bei den Motoren
+- Servo initialisieren und kalibrieren - Methoden in Hardware schreiben ✓
+- Ultraschall initialisieren und kalibrieren - Methoden in Hardware schreiben ✓
+- RGB Sensor initialisieren und kalibrieren - Methoden in Hardware schreiben ✓
+- foundBeacon ✓ (fast)
+- kleinere Kabeln anstatt lägnere Kabeln bei den Motoren ✓
 
+# TODOs für 27.11 #
+- komische Rotation noch vorhanden?
+- foundBeacon funktioniert?
+- Hindernisse
+- Labyrinth!
