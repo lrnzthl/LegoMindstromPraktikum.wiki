@@ -13,7 +13,7 @@ https://imgur.com/a/3cXE4
 Der Robot soll fähig sein, eine weiße Linie zu folgen.
 ![Linie](https://i.imgur.com/OaEsafp.jpg)
 
-Das Hindernis befindet sich auf der geraden Linie. Man darf (kann auch nicht) das Hindernis nicht verscieben.
+Das Hindernis befindet sich auf der geraden Linie. Man darf (kann) das Hindernis nicht verscieben.
 ![Linie](https://i.imgur.com/lTCmzmb.jpg)
 
 
