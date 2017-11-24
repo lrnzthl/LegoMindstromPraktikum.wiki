@@ -17,7 +17,7 @@ Der Robot soll fähig sein, eine weiße Linie zu folgen.
 
 Ein Labyrinth zu überwinden, ist auch ein Teil der Strecke. Dieses beinhaltet keine Schleifen und ist wieder eine weiße Linie. 
 
-![Labyrinth](https://i.imgur.com/qRmMLOE.jpg)
+![Labyrinth](https://i.imgur.com/YiNHPMP.jpg)
 
 ### Verschiebung von Hindernisse ###
 
