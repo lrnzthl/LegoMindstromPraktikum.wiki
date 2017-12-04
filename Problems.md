@@ -1,0 +1,2 @@
+- Robotentwurf schon in den ersten Wochen fertig haben. Dabei muss man beachten, dass die Stelle für das Ladekabel leicht zugänglich ist. 
+- Akku wird sehr schnell leer. Immer daran denken, ihm zu laden, wenn er nicht auf dem Parcour ist.
